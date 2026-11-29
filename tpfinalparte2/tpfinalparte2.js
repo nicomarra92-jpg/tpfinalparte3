@@ -21,7 +21,7 @@ function preload() {
   imgJugador = loadImage('data/Jugador.png');
   imgPared = loadImage('data/Pared.png');
   
-  tituloEstacinario = loadImage('data/titulo1.png');
+  tituloEstacinario = loadImage('data/Titulo1.png');
 
   
    CancionMenu = loadSound('Sonido/CancionTitulo.mp3');
