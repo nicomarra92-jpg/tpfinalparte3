@@ -16,12 +16,12 @@ let CancionMenu;
 
 function preload() {
   // Reemplazá los nombres de archivo por los que subiste a tu proyecto
-  imgPuerta = loadImage('data/puerta.png');
-  imgGanar = loadImage('data/ganar.png');
-  imgPerder = loadImage('data/perder.png');
-  imgSlime = loadImage('data/Slime.png');
-  imgJugador = loadImage('data/Jugador.png');
-  imgPared = loadImage('data/Pared.png');
+  imgPuerta = loadImage('/puerta.png');
+  imgGanar = loadImage('/ganar.png');
+  imgPerder = loadImage('/perder.png');
+  imgSlime = loadImage('/Slime.png');
+  imgJugador = loadImage('/Jugador.png');
+  imgPared = loadImage('/Pared.png');
   
   tituloEstacinario = loadImage('data/titulo1.png');
 
