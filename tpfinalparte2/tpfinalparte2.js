@@ -16,14 +16,14 @@ let CancionMenu;
 
 function preload() {
   // Reemplazá los nombres de archivo por los que subiste a tu proyecto
-  imgPuerta = loadImage('/puerta.png');
-  imgGanar = loadImage('/ganar.png');
-  imgPerder = loadImage('/perder.png');
-  imgSlime = loadImage('/Slime.png');
-  imgJugador = loadImage('/Jugador.png');
-  imgPared = loadImage('/Pared.png');
+  imgPuerta = loadImage('tpfinalparte2/data/puerta.png');
+  imgGanar = loadImage('tpfinalparte2/data/ganar.png');
+  imgPerder = loadImage('tpfinalparte2/data/perder.png');
+  imgSlime = loadImage('tpfinalparte2/data/Slime.png');
+  imgJugador = loadImage('tpfinalparte2/data/Jugador.png');
+  imgPared = loadImage('tpfinalparte2/data/Pared.png');
   
-  tituloEstacinario = loadImage('data/titulo1.png');
+  tituloEstacinario = loadImage('tpfinalparte2/data/titulo1.png');
 
   
   // Si tenés los frames del destello y la canción, cargalos acá:
