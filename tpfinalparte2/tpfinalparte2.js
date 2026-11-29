@@ -23,7 +23,7 @@ function preload() {
   imgJugador = loadImage('data/Jugador.png');
   imgPared = loadImage('data/Pared.png');
   
-  tituloEstacinario = loadImage('/titulo1.png');
+  tituloEstacinario = loadImage('data/titulo1.png');
 
   
   // Si tenés los frames del destello y la canción, cargalos acá:
