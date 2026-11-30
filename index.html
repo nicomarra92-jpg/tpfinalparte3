@@ -1,120 +1,210 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://cdn.jsdelivr.net/npm/beercss@5.0.3/dist/cdn/beer.min.css" rel="stylesheet">
-    <script type="module" src="https://cdn.jsdelivr.net/npm/beercss@5.0.3/dist/cdn/beer.min.js"></script>
-    <script type="module"
-        src="https://cdn.jsdelivr.net/npm/material-dynamic-colors@1.1.4/dist/cdn/material-dynamic-colors.min.js"></script>
-
-    <script src="sketch-dialog.js"></script>
 
     <title>TRABAJO PRACTICO FINAL PARTE 3</title>
+
+    <!-- BEER CSS: ESTRUCTURA -->
+    <link href="https://cdn.jsdelivr.net/npm/beercss@5.0.3/dist/cdn/beer.min.css" rel="stylesheet">
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/beercss@5.0.3/dist/cdn/beer.min.js"></script>
+
+    <!-- NES CSS: ESTÉTICA -->
+    <link href="https://unpkg.com/nes.css@2.3.0/css/nes.min.css" rel="stylesheet">
+
+    <!-- TIPOGRAFÍA -->
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+    <!-- TU SCRIPT -->
+    <script src="sketch-dialog.js" defer></script>
+
+    <!-- CSS PERSONALIZADO -->
+    <link rel="stylesheet" href="style.css">
+
 </head>
 
 <body>
 
     <main class="responsive">
 
-        <header>
+        <!-- HEADER -->
+
+        <header class="nes-container is-dark header">
+
             <h1>TP FINAL PARTE 3</h1>
+
             <p>
-                Bienvenido al Trabajo Final de la materia de Programación para medios interactivos orientado a
-                tecnologías web
+                Bienvenido al Trabajo Final de la materia de
+                Programación para Medios Interactivos orientado
+                a tecnologías web.
             </p>
 
         </header>
 
-        <article class="grid">
+
+        <!-- AUTORES -->
+
+        <section class="grid autores">
 
             <article class="m6 s12">
-                <div>
-                    <img src="data\Nico.png" width="300">
-                    <div class="max">
-                        <h5>Nicolás Marra</h5>
-                        <div>Alumno de Licenciatura en Diseño Multimedia de la Facultad de Artes </div>
-                    </div>
+
+                <div class="nes-container autor">
+
+                    <img src="data/Nico.png" alt="Nicolás Marra">
+
+                    <h5>Nicolás Marra</h5>
+
+                    <p>
+                        Alumno de Licenciatura en Diseño Multimedia
+                        de la Facultad de Artes.
+                    </p>
+
                 </div>
 
             </article>
 
+
             <article class="m6 s12">
-                <div>
-                    <img src="data\Valen.jpeg" width="300">
-                    <div class="max">
-                        <h5>Valentin Cavaller</h5>
-                        <div>Alumno de Licenciatura en Diseño Multimedia de la Facultad de Artes</div>
-                    </div>
+
+                <div class="nes-container autor">
+
+                    <img src="data/Valen.jpeg" alt="Valentín Cavaller">
+
+                    <h5>Valentín Cavaller</h5>
+
+                    <p>
+                        Alumno de Licenciatura en Diseño Multimedia
+                        de la Facultad de Artes.
+                    </p>
+
                 </div>
 
             </article>
 
-        </article>
+        </section>
 
-        <article id="explica" class="grid">
 
-            <div class="m9 s6">
-                <p>En este sitio podrás encontrar una aventura narrativa y un Minijuego basado en el clasico DRAGON
-                    QUEST.
-                    Desarrollado en el marco del Trabajo Final Parte 3 de la materia Programacion Para Medios
-                    Interactivos
-                    Orientado a Tecnologias Web </p>
+        <!-- PRESENTACIÓN -->
+
+        <section id="explica" class="grid presentacion">
+
+            <div class="m9 s12">
+
+                <div class="nes-container is-dark">
+
+                    <p>
+                        En este sitio podrás encontrar una aventura
+                        narrativa y un minijuego basado en el clásico
+                        DRAGON QUEST.
+
+                        Desarrollado en el marco del Trabajo Final
+                        Parte 3 de la materia Programación para
+                        Medios Interactivos orientado a Tecnologías Web.
+                    </p>
+
+                </div>
+
             </div>
-            <div class="m3 s6">
-                <img src="data\Portada.jpg" width="100%">
+
+
+            <div class="m3 s12">
+
+                <img src="data/Portada.jpg" alt="Portada del proyecto">
+
             </div>
 
-        </article>
+        </section>
 
-        <article id="juegos" class="grid ">
 
-            <article class="m4 s12 border">
-                <h3>Aventura Gráfica</h3>
-                <p class="title">Inspirado en Dragon Quest</p>
+        <!-- JUEGOS -->
 
-                <p>
-                    Un desconocido llega al Castillo de Tantegel.
-                    Un guardia le informa que un dragón ha capturado
-                    a la princesa...
-                </p>
+        <section id="juegos" class="grid juegos">
 
-                <button data-sketch="tpfinalparte1/index.html" data-title="Aventura gráfica">
-                    Iniciar aventura
-                </button>
-                
+            <!-- AVENTURA -->
+
+            <article class="m4 s12">
+
+                <div class="nes-container is-dark juego">
+
+                    <h3>Aventura Gráfica</h3>
+
+                    <p class="title">Inspirado en Dragon Quest</p>
+
+                    <p>
+                        Un desconocido llega al Castillo de Tantegel.
+                        Un guardia le informa que un dragón ha
+                        capturado a la princesa...
+                    </p>
+
+                    <button class="nes-btn is-primary"
+                        data-sketch="tpfinalparte1/index.html"
+                        data-title="Aventura gráfica">
+                        Iniciar aventura
+                    </button>
+
+                </div>
+
             </article>
 
-            <article class="m4 s12 border">
-                <img src="data/Portada2.jpeg" width="100%">
+
+            <!-- IMAGEN CENTRAL -->
+
+            <article class="m4 s12">
+
+                <div class="nes-container imagen-juego">
+
+                    <img src="data/Portada2.jpeg" alt="Imagen del minijuego">
+
+                </div>
+
             </article>
 
-            <article class="m4 s12 border">
 
-                <h3>Mini Juego</h3>
+            <!-- MINIJUEGO -->
 
-                <p>
-                    En esta instancia, el aventurado deberá atravesar
-                    el laberinto en busca de la puerta correcta...
-                </p>
+            <article class="m4 s12">
 
-                <button data-sketch="tpfinalparte2/index.html" data-title="Mini juego">
-                    Explorar la cueva
-                </button>
+                <div class="nes-container is-dark juego">
+
+                    <h3>Mini Juego</h3>
+
+                    <p>
+                        En esta instancia, el aventurado deberá
+                        atravesar el laberinto en busca de
+                        la puerta correcta...
+                    </p>
+
+                    <button class="nes-btn is-success"
+                        data-sketch="tpfinalparte2/index.html"
+                        data-title="Mini juego">
+                        Explorar la cueva
+                    </button>
+
+                </div>
+
             </article>
 
-        </article>
+        </section>
 
-        <footer id="finalizado" class="grid">
+
+        <!-- FOOTER -->
+
+        <footer id="finalizado" class="nes-container is-dark footer">
 
             <h2>PMIW</h2>
 
-            <p>Leo Garay - Christan Slva</p>
+            <p>Leo Garay - Christian Silva</p>
+
+            <p>INSERT COIN TO CONTINUE</p>
 
         </footer>
-    </main>
-</body>
 
+    </main>
+
+</body>
 
 </html>
