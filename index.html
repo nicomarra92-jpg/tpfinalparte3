@@ -6,205 +6,169 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>TRABAJO PRACTICO FINAL PARTE 3</title>
+    <title>TP FINAL PARTE 3</title>
 
-    <!-- BEER CSS: ESTRUCTURA -->
+    <!-- BEER CSS: estructura y grillas -->
     <link href="https://cdn.jsdelivr.net/npm/beercss@5.0.3/dist/cdn/beer.min.css" rel="stylesheet">
-
     <script type="module" src="https://cdn.jsdelivr.net/npm/beercss@5.0.3/dist/cdn/beer.min.js"></script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/material-dynamic-colors@1.1.4/dist/cdn/material-dynamic-colors.min.js"></script>
 
-    <!-- NES CSS: ESTÉTICA -->
+    <!-- NES.css: estética retro 8 bits -->
     <link href="https://unpkg.com/nes.css@2.3.0/css/nes.min.css" rel="stylesheet">
 
-    <!-- TIPOGRAFÍA -->
+    <!-- Tipografía pixel art -->
     <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
 
-    <!-- TU SCRIPT -->
+    <!-- Script de las ventanas de los juegos -->
     <script src="sketch-dialog.js" defer></script>
-
-    <!-- CSS PERSONALIZADO -->
-    <link rel="stylesheet" href="style.css">
 
 </head>
 
-<body>
+<body style="background-color: #151515; color: white;">
 
     <main class="responsive">
 
-        <!-- HEADER -->
+        <!-- ENCABEZADO -->
+        <header style="text-align: center; padding: 40px 10px;">
 
-        <header class="nes-container is-dark header">
-
-            <h1>TP FINAL PARTE 3</h1>
+            <h1 style="font-family: 'Press Start 2P'; font-size: 24px; line-height: 1.8;">
+                TP FINAL PARTE 3
+            </h1>
 
             <p>
-                Bienvenido al Trabajo Final de la materia de
-                Programación para Medios Interactivos orientado
-                a tecnologías web.
+                Bienvenido al Trabajo Final de la materia de Programación para medios interactivos orientado a tecnologías web.
             </p>
 
         </header>
 
-
-        <!-- AUTORES -->
-
-        <section class="grid autores">
+        <!-- PRESENTACIÓN DE LOS INTEGRANTES -->
+        <article class="grid">
 
             <article class="m6 s12">
+                <div class="nes-container is-dark with-title">
+                    <p class="title">PLAYER 1</p>
 
-                <div class="nes-container autor">
-
-                    <img src="data/Nico.png" alt="Nicolás Marra">
+                    <img src="data/Nico.png"
+                         width="100%"
+                         style="max-width: 300px; display: block; margin: auto;">
 
                     <h5>Nicolás Marra</h5>
 
                     <p>
-                        Alumno de Licenciatura en Diseño Multimedia
-                        de la Facultad de Artes.
+                        Alumno de Licenciatura en Diseño Multimedia de la Facultad de Artes.
                     </p>
-
                 </div>
-
             </article>
 
-
             <article class="m6 s12">
+                <div class="nes-container is-dark with-title">
+                    <p class="title">PLAYER 2</p>
 
-                <div class="nes-container autor">
-
-                    <img src="data/Valen.jpeg" alt="Valentín Cavaller">
+                    <img src="data/Valen.jpeg"
+                         width="100%"
+                         style="max-width: 300px; display: block; margin: auto;">
 
                     <h5>Valentín Cavaller</h5>
 
                     <p>
-                        Alumno de Licenciatura en Diseño Multimedia
-                        de la Facultad de Artes.
+                        Alumno de Licenciatura en Diseño Multimedia de la Facultad de Artes.
                     </p>
-
                 </div>
-
             </article>
 
-        </section>
+        </article>
 
-
-        <!-- PRESENTACIÓN -->
-
-        <section id="explica" class="grid presentacion">
+        <!-- DESCRIPCIÓN DEL PROYECTO -->
+        <article id="explica" class="grid" style="margin-top: 40px;">
 
             <div class="m9 s12">
-
                 <div class="nes-container is-dark">
-
                     <p>
-                        En este sitio podrás encontrar una aventura
-                        narrativa y un minijuego basado en el clásico
-                        DRAGON QUEST.
-
-                        Desarrollado en el marco del Trabajo Final
-                        Parte 3 de la materia Programación para
-                        Medios Interactivos orientado a Tecnologías Web.
+                        En este sitio podrás encontrar una aventura narrativa y un minijuego basado en el clásico DRAGON QUEST.
+                        Desarrollado en el marco del Trabajo Final Parte 3 de la materia Programación para Medios Interactivos
+                        Orientado a Tecnologías Web.
                     </p>
-
                 </div>
-
             </div>
-
 
             <div class="m3 s12">
-
-                <img src="data/Portada.jpg" alt="Portada del proyecto">
-
+                <img src="data/Portada.jpg" width="100%">
             </div>
 
-        </section>
+        </article>
 
+        <!-- SECCIÓN DE JUEGOS -->
+        <article id="juegos" class="grid" style="margin-top: 40px;">
 
-        <!-- JUEGOS -->
-
-        <section id="juegos" class="grid juegos">
-
-            <!-- AVENTURA -->
-
+            <!-- AVENTURA GRÁFICA -->
             <article class="m4 s12">
+                <div class="nes-container is-dark with-title" style="height: 100%;">
 
-                <div class="nes-container is-dark juego">
+                    <p class="title">AVENTURA</p>
 
                     <h3>Aventura Gráfica</h3>
 
-                    <p class="title">Inspirado en Dragon Quest</p>
+                    <p>
+                        Inspirado en Dragon Quest.
+                    </p>
 
                     <p>
                         Un desconocido llega al Castillo de Tantegel.
-                        Un guardia le informa que un dragón ha
-                        capturado a la princesa...
+                        Un guardia le informa que un dragón ha capturado
+                        a la princesa...
                     </p>
 
                     <button class="nes-btn is-primary"
-                        data-sketch="tpfinalparte1/index.html"
-                        data-title="Aventura gráfica">
+                            data-sketch="tpfinalparte1/index.html"
+                            data-title="Aventura gráfica">
                         Iniciar aventura
                     </button>
 
                 </div>
-
             </article>
-
 
             <!-- IMAGEN CENTRAL -->
-
             <article class="m4 s12">
-
-                <div class="nes-container imagen-juego">
-
-                    <img src="data/Portada2.jpeg" alt="Imagen del minijuego">
-
-                </div>
-
+                <img src="data/Portada2.jpeg" width="100%">
             </article>
 
-
-            <!-- MINIJUEGO -->
-
+            <!-- MINI JUEGO -->
             <article class="m4 s12">
+                <div class="nes-container is-dark with-title" style="height: 100%;">
 
-                <div class="nes-container is-dark juego">
+                    <p class="title">MINI JUEGO</p>
 
                     <h3>Mini Juego</h3>
 
                     <p>
-                        En esta instancia, el aventurado deberá
-                        atravesar el laberinto en busca de
-                        la puerta correcta...
+                        En esta instancia, el aventurado deberá atravesar
+                        el laberinto en busca de la puerta correcta...
                     </p>
 
                     <button class="nes-btn is-success"
-                        data-sketch="tpfinalparte2/index.html"
-                        data-title="Mini juego">
+                            data-sketch="tpfinalparte2/index.html"
+                            data-title="Mini juego">
                         Explorar la cueva
                     </button>
 
                 </div>
-
             </article>
 
-        </section>
+        </article>
 
+        <!-- PIE DE PÁGINA -->
+        <footer id="finalizado"
+                style="text-align: center; padding: 50px 10px; margin-top: 40px;">
 
-        <!-- FOOTER -->
+            <h2 style="font-family: 'Press Start 2P'; font-size: 18px;">
+                PMIW
+            </h2>
 
-        <footer id="finalizado" class="nes-container is-dark footer">
-
-            <h2>PMIW</h2>
-
-            <p>Leo Garay - Christian Silva</p>
-
-            <p>INSERT COIN TO CONTINUE</p>
+            <p>Leo Garay - Christan Slva</p>
 
         </footer>
 
     </main>
 
 </body>
-
 </html>
